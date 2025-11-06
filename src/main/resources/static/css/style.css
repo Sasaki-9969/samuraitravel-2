@@ -1,0 +1,194 @@
+html {
+	font-size: 14px;
+}
+
+body {
+	font-family: 'Noto Sans JP', sans-serif;
+}
+
+h1 {
+	font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+	color: #5196a6;
+	text-decoration: none !important;
+}
+
+/*カーソルを合わせたら色が変わる*/
+a:hover {
+	color: #407784;
+}
+
+footer {
+	width: 100%;
+	height: 60px;
+	position: absolute;
+	bottom: 0;
+	background-color: #f2f0eb;
+}
+
+.samuraitravel-wrapper {
+	min-height: 100vh;
+	position: relative;
+	padding-bottom: 60px;
+	box-sizing: border-box;
+}
+
+.samuraitravel-navbar {
+	min-height: 60px;
+}
+
+.samuraitravel-logo {
+	height: 30px;
+}
+
+.samuraitravel-btn {
+	background-color: #5196a6 !important;
+	transition: 0.1s;
+}
+
+.samuraitravel-btn:hover {
+	opacity: 0.8;
+}
+
+.samuraitravel-dropdown-item:active {
+	background-color: #5196a6;
+}
+
+/*ページネーション*/
+.samuraitravel-page-link {
+  color: #5196a6;
+}
+
+.samuraitravel-page-link:hover {
+  color: #407784;
+}
+
+.samuraitravel-active {
+  background-color: #5196a6 !important;
+  border-color: #5196a6 !important;
+}
+
+/*民宿詳細ページの説明欄を折り返し表示にする*/
+.samuraitravel-pre-wrap {
+	white-space: pre-wrap;
+}
+
+/*民宿削除用のモーダルウィンドウ*/
+.samuraitravel-link-danger {
+	color: #f2594b;
+}
+
+.samuraitravel-link-danger:hover {
+	color: #a63c3c;
+}
+
+.samuraitravel-btn-danger {
+	background-color: #f2594b !important;
+	transition: 0.1s;
+}
+
+.samuraitravel-btn-danger:hover {
+	opacity: 0.8;
+}
+
+/*会員用の民宿一覧ページ*/
+.samuraitravel-card-link {
+  transition: 0.3s;
+}
+
+.samuraitravel-card-link:hover {
+  opacity: 0.7;
+}
+
+.samuraitravel-horizontal-card-image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.samuraitravel-sort-box{
+	width: 150px;
+}
+
+/*トップページ*/
+.samuraitravel-vertical-card-image {
+	width: 100%;
+	height: 150px;
+	object-fit: cover;
+}
+
+.samuraitravel-search-form {
+	max-width: 300px;
+}
+
+/*トップページのデザイン*/
+.samuraitravel-swiper {
+	width: 100%;
+	height: 480px;
+}
+
+.samuraitravel-overlay-background {
+	width: 100%;
+	height: 480px;
+	object-fit: cover;
+}
+
+.samuraitravel-overlay-background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 10;
+}
+
+.samuraitravel-overlay-text {
+  padding: 0 70px;
+}
+
+.samuraitravel-catchphrase-heading {
+  font-size: 36px;
+  line-height: 1.5;
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 600;
+  text-shadow: 0.25rem 0.25rem 1rem rgb(0 0 0 / 60%);
+}
+
+.samuraitravel-catchphrase-paragraph {
+  font-size: 16px;
+  line-height: 2;
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 400;
+  text-shadow: 0.25rem 0.25rem 1rem rgb(0 0 0 / 60%);
+}
+
+.samuraitravel-accordion-body:hover {
+  background-color: #f8f9fa;
+}
+
+.samuraitravel-accordion-body:active {
+  background-color: #5196a6;
+  color: #ffffff;
+}
+
+/*レビューページの評価*/
+.samuraitravel-star {
+  color: #ffa500;
+} 
+
+.samuraitravel-star:focus {
+  color: #ffa500;
+}
+
+/*レスポンシブデザイン*/
+@media screen and (min-width: 1400px) {
+ .samuraitravel-container {
+   max-width: 1200px;
+ }
+}
+
