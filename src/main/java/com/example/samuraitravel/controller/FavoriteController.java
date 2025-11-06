@@ -47,7 +47,7 @@ public class FavoriteController {
 	}
 	
 	// 新しいお気に入りを登録する。
-	@PostMapping("/houses/{houseId}/favorite/create")
+	@PostMapping("/houses/{houseId}/favorites/create")
 	public String create(@PathVariable(name = "houseId") Integer houseId,
 						@AuthenticationPrincipal UserDetailsImpl userDetailsImpl,
 						RedirectAttributes redirectAttributes,
@@ -71,7 +71,7 @@ public class FavoriteController {
 	}
 	
 	// 指定されたお気に入りを削除する。
-	@PostMapping("/houses/{houseId}/favorite/{favoriteId}/delete")
+	@PostMapping("/houses/{houseId}/favorites/{favoriteId}/delete")
 	public String delete(@PathVariable(name = "houseId") Integer houseId,
 						@PathVariable(name = "favoriteId") Integer favoriteId,
 						@AuthenticationPrincipal UserDetailsImpl userDetailsImpl,

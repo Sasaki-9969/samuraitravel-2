@@ -39,11 +39,11 @@ public class FavoriteService {
 	// 指定した民宿とユーザーのお気に入りを登録する。
 	@Transactional
 	public void createFavorite(House house, User user) {
+		
 		Favorite favorite = new Favorite();
 		
 		favorite.setHouse(house);
 		favorite.setUser(user);
-		
 		favoriteRepository.save(favorite);
 	}
 	
