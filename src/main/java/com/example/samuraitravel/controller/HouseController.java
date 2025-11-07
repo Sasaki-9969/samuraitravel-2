@@ -134,7 +134,7 @@ public class HouseController {
         model.addAttribute("newReviews", newReviews);        
         model.addAttribute("totalReviewCount", totalReviewCount);
         model.addAttribute("favorite", favorite);
-        model.addAttribute("isfavorite", isFavorite);
+        model.addAttribute("isFavorite", isFavorite);
 		
 		return "houses/show";
 	}
